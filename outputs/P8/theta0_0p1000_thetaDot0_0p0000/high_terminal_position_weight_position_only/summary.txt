@@ -1,0 +1,51 @@
+LQR simulation summary
+======================
+
+Setup key: P8
+Setup title: Problem 8
+Setup note: Problem 8 formulation: penalize angular position only; angular velocity is measured but not weighted in the cost.
+
+Design case: high_terminal_position_weight_position_only
+
+Initial configuration:
+theta0 = 0.1000 rad
+thetaDot0 = 0.0000 rad/s
+
+Simulation parameters:
+Ts = 0.1000 s
+k1 = 100
+
+State cost matrix Q:
+10.00000000   0.00000000
+0.00000000   0.00000000
+
+Control cost R:
+0.10000000
+
+Terminal cost matrix Qf:
+50.00000000   0.00000000
+0.00000000   0.00000000
+
+Discrete-time system matrices:
+Ahat =
+1.00000000   0.08015573
+0.00000000   0.63128365
+
+Bhat =
+0.00339510
+0.06308256
+
+Chat =
+1.00000000   0.00000000
+0.00000000   1.00000000
+
+Closed-loop total cost J = 0.82254854
+Open-loop total cost J_open = 10.50000000
+
+Initial gain F_0 =
+9.29117715   1.79746327
+
+Initial Riccati matrix P_0 =
+82.25485415  12.63466136
+12.63466136   2.38223860
+
