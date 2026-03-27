@@ -1,0 +1,47 @@
+LQR simulation summary
+======================
+
+Design case: high_position_weight
+
+Initial configuration:
+theta0 = 0.1000 rad
+thetaDot0 = 0.0000 rad/s
+
+Simulation parameters:
+Ts = 0.1000 s
+k1 = 100
+
+State cost matrix Q:
+50.00000000   0.00000000
+0.00000000   1.00000000
+
+Control cost R:
+0.10000000
+
+Terminal cost matrix Qf:
+10.00000000   0.00000000
+0.00000000   1.00000000
+
+Discrete-time system matrices:
+Ahat =
+1.00000000   0.08015573
+0.00000000   0.63128365
+
+Bhat =
+0.00339510
+0.06308256
+
+Chat =
+1.00000000   0.00000000
+0.00000000   1.00000000
+
+Closed-loop total cost J = 2.50769399
+Open-loop total cost J_open = 50.10000000
+
+Initial gain F_0 =
+18.97958428   3.67401693
+
+Initial Riccati matrix P_0 =
+250.76939861  28.26492025
+28.26492025   5.98196206
+

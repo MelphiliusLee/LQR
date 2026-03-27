@@ -1,0 +1,44 @@
+LQR simulation summary
+======================
+
+Initial configuration:
+theta0 = 0.1000 rad
+thetaDot0 = 0.5000 rad/s
+
+Simulation parameters:
+Ts = 0.1000 s
+k1 = 100
+
+State cost matrix Q:
+10.00000000   0.00000000
+0.00000000   1.00000000
+
+Control cost R:
+0.10000000
+
+Terminal cost matrix Qf:
+10.00000000   0.00000000
+0.00000000   1.00000000
+
+Discrete-time system matrices:
+Ahat =
+1.00000000   0.08015573
+0.00000000   0.63128365
+
+Bhat =
+0.00339510
+0.06308256
+
+Chat =
+1.00000000   0.00000000
+0.00000000   1.00000000
+
+Total cost J = 3.10083288
+
+Initial gain F_0 =
+9.07225167   2.18966743
+
+Initial Riccati matrix P_0 =
+88.56289116  12.70688280
+12.70688280   3.77806274
+

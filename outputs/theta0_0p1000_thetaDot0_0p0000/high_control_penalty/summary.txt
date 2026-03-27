@@ -1,0 +1,47 @@
+LQR simulation summary
+======================
+
+Design case: high_control_penalty
+
+Initial configuration:
+theta0 = 0.1000 rad
+thetaDot0 = 0.0000 rad/s
+
+Simulation parameters:
+Ts = 0.1000 s
+k1 = 100
+
+State cost matrix Q:
+10.00000000   0.00000000
+0.00000000   1.00000000
+
+Control cost R:
+1.00000000
+
+Terminal cost matrix Qf:
+10.00000000   0.00000000
+0.00000000   1.00000000
+
+Discrete-time system matrices:
+Ahat =
+1.00000000   0.08015573
+0.00000000   0.63128365
+
+Bhat =
+0.00339510
+0.06308256
+
+Chat =
+1.00000000   0.00000000
+0.00000000   1.00000000
+
+Closed-loop total cost J = 2.12869109
+Open-loop total cost J_open = 10.10000000
+
+Initial gain F_0 =
+3.07310328   0.69731842
+
+Initial Riccati matrix P_0 =
+212.86910873  40.12186658
+40.12186658   9.83108010
+
